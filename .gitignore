@@ -1,0 +1,18 @@
+# IntelliJ IDEA
+/.idea
+*.iml
+/out
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Build
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs e arquivos temporários
+*.log
+*.tmp
